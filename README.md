@@ -1,6 +1,6 @@
 # SQL Portfolio
 ## About This Portfolio
-
+I worked as a Clinical Research Coordinator, gaining hands-on experience with clinical trial documentation, CRFs, EDC systems, and study coordination. I'm now transitioning into Clinical Data Management, building practical skills in SQL and MySQL through projects to support my goal of an entry-level CDM role.
 This repository showcases my SQL and MySQL upskilling journey, with a focus on applications relevant to Clinical Data Management and clinical research.
 
 I have experience as a Clinical Research Coordinator, where I developed practical exposure to clinical trial documentation, source data, CRFs, EDC systems, patient data, and study coordination.
